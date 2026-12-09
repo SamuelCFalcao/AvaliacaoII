@@ -1,6 +1,6 @@
 # Avaliação II da cadeira de Avaliação Computacional Aplicada a Jogos  
 
-## Protótipo de um ambiente de uma sala onde um guarda patrulha e o jogador tem que se esconder dele, e se entrar no seu campo de visão, é perseguido.
+## Protótipo de um ambiente de uma sala onde um guarda patrulha e o jogador tem que se esconder dele, e se o jogador entrar no campo de visão do guarda, é perseguido.
 
 > O protótipo é feito para rodar no [p5.js](https://editor.p5js.org/).
 
