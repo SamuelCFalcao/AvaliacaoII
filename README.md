@@ -9,15 +9,15 @@ O jogador inicia no centro da sala, e pode se mover em todas as direções utili
 ## Conceitos abordados
 
 1. **Máquina de Estados Finita (FSM):** Gerencia a alteração de comportamento do guarda entre os estados `PATRULHAR` e `PERSEGUIR`.
-2. **Steering (Seek):** Calcula a força de direcionamento ($\vec{f}_{steering} = \vec{v}_{desejada} - \vec{v}_{atual}$) para produzir uma movimentação suave em direção ao alvo.
+2. **Steering (Seek):** Calcula a velocidade de direcionamento com a fórmula ($\vec{f}_{steering} = \vec{v}_{desejada} - \vec{v}_{atual}$) para suavizar a movimentação em direção ao alvo no estado de perseguição.
 
 ## Engenharia de Software
 
 Os módulos estão devidamente isolados, permitindo testar a lógica de cada um dos conceitos apresentados separadamente. Além disso, foram utilizados os seguintes padrões de projeto no código:
 
-* **Padrão State:** Utilizado na tomada de decisão da FSM (`pensar`), garantindo transições de estado limpas e mutuamente exclusivas.
-* **Padrão Strategy:** Implementado nas funções de decisão do Guarda (`pensar`) e no algoritmo de movimentação de perseguição (`agir`), tratando esses comportamentos como estratégias trocáveis.
-* **Padrão Component:** Organizado através da arquitetura canônica **Sentir–Pensar–Agir** nas funções `sentir`, `pensar` e `agir` do código, separando a coleta de dados da decisão e da atuação física.
+* **Padrão State:** Utilizado no estado de (`pensar`) da FSM, garantindo transições mutuamente exclusivas.
+* **Padrão Strategy:** Implementado nas funções do Guarda de (`pensar`) e no algoritmo de movimentação de perseguição (`agir`), tratando esses comportamentos como estratégias trocáveis.
+* **Padrão Component:** Organizado através da arquitetura de **Sentir–Pensar–Agir** nas suas respectivas funções do código, utilizando métodos distintos para cada um.
 
 ## Testes e Viabilidade do Código
 
