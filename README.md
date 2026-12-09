@@ -28,5 +28,6 @@ Os testes feitos para a viabilidade do código foram meramente rodar o código n
 O **p5.js** exibe na tela diretamente o que o seu código está fazendo, dando um feedback visual imediato da funcionalidade do seu código. É fácil de ser implementado, pois você pode criar elementos na tela facilmente apenas os desenhando, sem precisar criar corpos rígidos (físicos) com regras de colisão para demonstrar uma funcionalidade, sendo uma maneira mais simples de criar um protótipo pensando na resposta visual e interação direta, mas sendo menos eficiente no que diz respeito às regras de física de jogos. Mas como dispensa a configuração de uma engine mais pesada, é extremamente leve de rodar na sua máquina.
 
 ### Alternativas
-**Godot** (GDSCript): É uma engine gratuita, possui arquitetura de nós e sistema de navegação e física nativo. A sua linguagem, o GDScript, apresenta uma certa similaridade com o Python, e assim como ele, é uma linguagem que favorece a orientação à dados.
+**Godot** (GDScript): É uma engine gratuita, possui arquitetura de nós e sistema de navegação e física nativo. A sua linguagem, o GDScript, apresenta uma certa similaridade com o Python, e assim como ele, é uma linguagem que favorece a orientação à dados.
+
 **Unity** (C#): Uma engine padrão da grande indústria. Possui uma física 2D robusta e uma boa estrutura de escalabilidade para diversos agentes. A sua linguagem, C#, possui uma tipagem forte, excelente para implementar padrões de projeto complexos.
